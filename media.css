@@ -12,3 +12,9 @@
 .hero h1{font-size:clamp(1.9rem,3.6vw,2.7rem)}
 .hero-copy{max-width:32rem}
 }
+@media (max-width:820px){
+.hero-inner{min-height:auto;align-items:flex-start;background-position:center bottom}
+.hero-inner::after{background:linear-gradient(180deg,rgba(247,239,223,.98) 0%,rgba(247,239,223,.96) 46%,rgba(247,239,223,.55) 72%,rgba(247,239,223,0) 96%)}
+.hero-copy{padding-block:26px 150px;max-width:none}
+.hero h1{font-size:clamp(1.9rem,8vw,2.4rem)}
+}
