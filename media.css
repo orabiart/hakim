@@ -6,3 +6,9 @@
 .hero h1{font-size:clamp(2rem,4.2vw,3rem)}
 }
 .hero p{color:#3D362B}
+@media (min-width:821px){
+.hero-inner::before{content:"";position:absolute;inset:0;background-image:inherit;background-size:cover;background-position:center;transform:scaleX(-1);z-index:0}
+.hero-inner::after{background:linear-gradient(270deg,rgba(247,239,223,.99) 0%,rgba(247,239,223,.96) 40%,rgba(247,239,223,.5) 62%,rgba(247,239,223,0) 80%)}
+.hero h1{font-size:clamp(1.9rem,3.6vw,2.7rem)}
+.hero-copy{max-width:32rem}
+}
